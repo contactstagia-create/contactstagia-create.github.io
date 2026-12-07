@@ -44,6 +44,20 @@
   </url>
 
   <url>
+    <loc>https://stagia.app/setlist-concert.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stagia.app/setlist-concert.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stagia.app/en/gig-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stagia.app/es/setlist-concierto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://stagia.app/pt-br/setlist-show.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stagia.app/de/konzert-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stagia.app/it/scaletta-concerto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stagia.app/setlist-concert.html"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://stagia.app/metronome-batteur.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://stagia.app/metronome-batteur.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://stagia.app/en/drummer-metronome.html"/>
@@ -178,6 +192,20 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://stagia.app/de/InBeat.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://stagia.app/it/InBeat.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stagia.app/InBeat.html"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://stagia.app/en/gig-setlist.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stagia.app/setlist-concert.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stagia.app/en/gig-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stagia.app/es/setlist-concierto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://stagia.app/pt-br/setlist-show.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stagia.app/de/konzert-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stagia.app/it/scaletta-concerto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stagia.app/setlist-concert.html"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -324,6 +352,20 @@
   </url>
 
   <url>
+    <loc>https://stagia.app/es/setlist-concierto.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stagia.app/setlist-concert.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stagia.app/en/gig-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stagia.app/es/setlist-concierto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://stagia.app/pt-br/setlist-show.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stagia.app/de/konzert-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stagia.app/it/scaletta-concerto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stagia.app/setlist-concert.html"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
     <loc>https://stagia.app/es/metronomo-baterista.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://stagia.app/metronome-batteur.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://stagia.app/en/drummer-metronome.html"/>
@@ -458,6 +500,20 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://stagia.app/de/InBeat.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://stagia.app/it/InBeat.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stagia.app/InBeat.html"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://stagia.app/pt-br/setlist-show.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stagia.app/setlist-concert.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stagia.app/en/gig-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stagia.app/es/setlist-concierto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://stagia.app/pt-br/setlist-show.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stagia.app/de/konzert-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stagia.app/it/scaletta-concerto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stagia.app/setlist-concert.html"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -604,6 +660,20 @@
   </url>
 
   <url>
+    <loc>https://stagia.app/de/konzert-setlist.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stagia.app/setlist-concert.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stagia.app/en/gig-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stagia.app/es/setlist-concierto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://stagia.app/pt-br/setlist-show.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stagia.app/de/konzert-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stagia.app/it/scaletta-concerto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stagia.app/setlist-concert.html"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
     <loc>https://stagia.app/de/metronom-schlagzeuger.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://stagia.app/metronome-batteur.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://stagia.app/en/drummer-metronome.html"/>
@@ -738,6 +808,20 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://stagia.app/de/InBeat.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://stagia.app/it/InBeat.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stagia.app/InBeat.html"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://stagia.app/it/scaletta-concerto.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://stagia.app/setlist-concert.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stagia.app/en/gig-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://stagia.app/es/setlist-concierto.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://stagia.app/pt-br/setlist-show.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stagia.app/de/konzert-setlist.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stagia.app/it/scaletta-concerto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stagia.app/setlist-concert.html"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
