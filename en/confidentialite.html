@@ -38,7 +38,9 @@
 <meta name="twitter:description" content="Stagia's privacy policy — data collected, cookies, GDPR and your rights.">
 <meta name="twitter:image" content="https://stagia.app/assets/og-stagia.png">
 <meta name="theme-color" content="#0C0A18">
-<style>html,body{background:#0C0A18}</style>
+<style>
+  /* Hauteur automatique des images dont la taille est déclarée */
+  :where(img[width][height]) { height: auto; }html,body{background:#0C0A18}</style>
 <link rel="stylesheet" href="/colors_and_type.css?v=4">
 <link rel="stylesheet" href="/product.css?v=4">
 <style>
@@ -90,8 +92,8 @@
 <!-- NAV -->
 <nav aria-label="Main navigation">
   <div class="nav-inner">
-    <a class="brand" href="index.html">
-      <img src="/assets/stagia-logo-watermark.png" alt="">
+    <a class="brand" href="./">
+      <img src="/assets/stagia-logo-watermark.png" width="2000" height="2000" alt="">
       <span class="name">Stagia</span>
     </a>
     <div class="nav-links">
@@ -244,8 +246,8 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="index.html">
-          <img src="/assets/stagia-logo-watermark.png" alt="" style="width:40px;height:40px">
+        <a class="brand" href="./">
+          <img src="/assets/stagia-logo-watermark.png" width="2000" height="2000" alt="" style="width:40px;height:40px">
           <span class="name">Stagia</span>
         </a>
         <p>Digital tools created for musicians, by musicians — forget the paper, keep the music. Built for the stage, rehearsal, and organization.</p>
@@ -274,7 +276,7 @@
     <div class="foot-bottom">
       <span>© 2026 Stagia · By musicians, for musicians.</span>
       <span>contact@stagia.app</span>
-      <span>v0.1.68</span>
+      <span>v0.1.69</span>
     </div>
   </div>
 </footer>

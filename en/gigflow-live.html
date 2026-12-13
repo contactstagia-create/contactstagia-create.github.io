@@ -54,7 +54,9 @@
   "publisher": { "@type": "Organization", "name": "Stagia", "url": "https://stagia.app/" }
 }
 </script>
-<style>html,body{background:#0C0A18}</style>
+<style>
+  /* Hauteur automatique des images dont la taille est déclarée */
+  :where(img[width][height]) { height: auto; }html,body{background:#0C0A18}</style>
 <link rel="stylesheet" href="/colors_and_type.css?v=4">
 <link rel="stylesheet" href="/product.css?v=4">
 <style>
@@ -122,8 +124,8 @@
 <!-- NAV -->
 <nav aria-label="Main navigation">
   <div class="nav-inner">
-    <a class="brand" href="index.html">
-      <img src="/assets/stagia-logo-watermark.png" alt="">
+    <a class="brand" href="./">
+      <img src="/assets/stagia-logo-watermark.png" width="2000" height="2000" alt="">
       <span class="name">Stagia</span>
     </a>
     <div class="nav-links">
@@ -175,7 +177,7 @@
     </div>
     <div class="device-wrap">
       <div class="phone">
-        <div class="screen lb-canvas"><img src="/assets/screens/en/gigflow-live-stage.png" alt="GigFlow Live — Stage mode" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="screen lb-canvas"><img src="/assets/screens/en/gigflow-live-stage.png" width="630" height="840" alt="GigFlow Live — Stage mode" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
     <div class="hero-cta">
@@ -253,7 +255,7 @@
         <p>Access any song instantly — no connection, no stress. Search, key, tempo, and duration all in view, ready for the stage. With “All songs”, the library is arranged in folders: one for each category you create yourself, with its song count. One tap folds or unfolds a folder, and Live remembers it. Move a song to a category from its ⋯ menu → “Move to a category…”, and rename or delete a category from its folder — songs are never deleted. Demo songs stay in a “Demos” folder you can hide. You can also filter by artist or by category.</p>
       </div>
       <div class="feat-media">
-        <div class="framed lb-canvas"><img src="/assets/screens/en/songs-list.png" alt="GigFlow Live — Library arranged in folders by category" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="framed lb-canvas"><img src="/assets/screens/en/songs-list.png" width="1474" height="1400" alt="GigFlow Live — Library arranged in folders by category" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
 
@@ -264,7 +266,7 @@
         <p>Create your setlists, reorder by drag-and-drop, add venue and date. Select several songs from your library and create a setlist in one tap, no retyping. Total duration is calculated automatically. Change the order or swap a song at any time, even at the last minute, straight from your library. Launch the show — and stay in control from start to finish.</p>
       </div>
       <div class="feat-media">
-        <div class="framed lb-canvas"><img src="/assets/screens/en/setlists.png" alt="GigFlow Live — Setlists" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="framed lb-canvas"><img src="/assets/screens/en/setlists.png" width="1474" height="880" alt="GigFlow Live — Setlists" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
 
@@ -281,8 +283,8 @@
         </ul>
       </div>
       <div class="feat-media photo-duo">
-        <div class="photo-card"><img src="/assets/photos/live-mode-dark.jpg" alt="A band playing a bistro gig at night, GigFlow Live mounted on mic stands in dark theme" loading="lazy"></div>
-        <div class="photo-card"><img src="/assets/photos/live-mode-light.jpg" alt="A band playing a daytime terrace gig, GigFlow Live mounted on mic stands in light theme" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/live-mode-dark.jpg" width="640" height="426" alt="A band playing a bistro gig at night, GigFlow Live mounted on mic stands in dark theme" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/live-mode-light.jpg" width="640" height="427" alt="A band playing a daytime terrace gig, GigFlow Live mounted on mic stands in light theme" loading="lazy"></div>
       </div>
     </div>
 
@@ -293,7 +295,7 @@
         <p>A row of colored pills at the top of the screen represents each section of the song. One tap takes you straight there. Sections are never split across two pages.</p>
       </div>
       <div class="feat-media">
-        <div class="framed lb-canvas"><img src="/assets/screens/en/preview-song.png" alt="Progress bar — section navigation" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="framed lb-canvas"><img src="/assets/screens/en/preview-song.png" width="1474" height="1816" alt="Progress bar — section navigation" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
 
@@ -304,7 +306,7 @@
         <p>The ⋯ menu of the Live screen gathers your settings. The “Display” slider offers “Text” (lyrics only), “Text + chords” or “Chords” (a compact chord grid); a second slider controls the chord diagrams: Hidden, Diagrams or Multi-line. Further down, the Theme slider goes from Dark to Day or Sun, with a Contrast button. Colored lyrics, bold, sections, section bar, Beat/Tempo and subdivisions switch on with a tap. You can drag the menu out of the way so it never hides what you are reading.</p>
       </div>
       <div class="feat-media">
-        <div class="framed lb-canvas"><img src="/assets/screens/en/live-reglages-affichage.png" alt="GigFlow Live display settings menu: Display slider (Text, Text + chords, Chords), diagrams slider (Hidden, Diagrams, Multi-line) and Theme slider (Dark, Day, Sun)" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="framed lb-canvas"><img src="/assets/screens/en/live-reglages-affichage.png" width="1474" height="1970" alt="GigFlow Live display settings menu: Display slider (Text, Text + chords, Chords), diagrams slider (Hidden, Diagrams, Multi-line) and Theme slider (Dark, Day, Sun)" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
 
@@ -324,7 +326,7 @@
         <a class="more" href="gigflow-editor.html" style="color:var(--brand-amber-300);">Discover GigFlow Editor to prepare your songs <i data-lucide="arrow-right"></i></a>
       </div>
       <div class="feat-media">
-        <div class="framed lb-canvas"><img src="/assets/screens/en/editor-live-preview.png" alt="Live preview in GigFlow Editor: how a song will look on stage" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="framed lb-canvas"><img src="/assets/screens/en/editor-live-preview.png" width="480" height="690" alt="Live preview in GigFlow Editor: how a song will look on stage" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
 
@@ -398,11 +400,11 @@
     </div>
     <div class="eco-photos">
       <div>
-        <div class="photo-card"><img src="/assets/photos/live-ecosystem-band.jpg" alt="A full band at a festival, GigFlow Live on three mic stands and InBeat on the drum kit" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/live-ecosystem-band.jpg" width="1000" height="609" alt="A full band at a festival, GigFlow Live on three mic stands and InBeat on the drum kit" loading="lazy"></div>
         <p class="eco-cap">On stage, full band</p>
       </div>
       <div>
-        <div class="photo-card"><img src="/assets/photos/live-duo.jpg" alt="A duo at the piano, GigFlow Live on a stand beside the keyboard" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/live-duo.jpg" width="700" height="467" alt="A duo at the piano, GigFlow Live on a stand beside the keyboard" loading="lazy"></div>
         <p class="eco-cap">As a duo, at home</p>
       </div>
     </div>
@@ -433,8 +435,8 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="index.html">
-          <img src="/assets/stagia-logo-watermark.png" alt="" style="width:40px;height:40px">
+        <a class="brand" href="./">
+          <img src="/assets/stagia-logo-watermark.png" width="2000" height="2000" alt="" style="width:40px;height:40px">
           <span class="name">Stagia</span>
         </a>
         <p>Digital tools created for musicians, by musicians — forget the paper, keep the music. Built for the stage, rehearsal, and organization.</p>
@@ -463,7 +465,7 @@
     <div class="foot-bottom">
       <span>© 2026 Stagia · By musicians, for musicians.</span>
       <span>contact@stagia.app</span>
-      <span>v0.1.68</span>
+      <span>v0.1.69</span>
     </div>
   </div>
 </footer>

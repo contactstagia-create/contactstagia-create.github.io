@@ -54,7 +54,9 @@
   "publisher": { "@type": "Organization", "name": "Stagia", "url": "https://stagia.app/" }
 }
 </script>
-<style>html,body{background:#0C0A18}</style>
+<style>
+  /* Hauteur automatique des images dont la taille est déclarée */
+  :where(img[width][height]) { height: auto; }html,body{background:#0C0A18}</style>
 <link rel="stylesheet" href="/colors_and_type.css?v=4">
 <link rel="stylesheet" href="/product.css?v=4">
 <style>
@@ -221,8 +223,8 @@
 <!-- NAV -->
 <nav aria-label="Hauptnavigation">
   <div class="nav-inner">
-    <a class="brand" href="index.html">
-      <img src="/assets/stagia-logo-watermark.png" alt="">
+    <a class="brand" href="./">
+      <img src="/assets/stagia-logo-watermark.png" width="2000" height="2000" alt="">
       <span class="name">Stagia</span>
     </a>
     <div class="nav-links">
@@ -289,7 +291,7 @@
     <div class="device-wrap">
       <div class="phone">
         <div class="screen lb-canvas">
-          <img src="/assets/screens/de/inbeat-live.png" alt="InBeat — Live-Bildschirm" data-lightbox>
+          <img src="/assets/screens/de/inbeat-live.png" width="1080" height="1920" alt="InBeat — Live-Bildschirm" data-lightbox>
           <span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span>
         </div>
       </div>
@@ -368,7 +370,7 @@
         <p>Jeder Song behält sein Tempo, seine Taktart und seine Dauer. Suche, finde und öffne jeden Song mit zwei Tipps.</p>
       </div>
       <div class="feat-media">
-        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/de/inbeat-library.png" alt="InBeat — Bibliothek" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
+        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/de/inbeat-library.png" width="1080" height="1920" alt="InBeat — Bibliothek" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
       </div>
     </div>
 
@@ -379,8 +381,8 @@
         <p>Bearbeite jeden Song (Taktart, BPM, Dauer, Tonart, Notizen) und ordne deine Songs per Drag-and-drop in der Reihenfolge des Konzerts an, mit Ort, Datum und Gesamtdauer. Danach lädt <span class="ib-name">InBeat</span> jedes Tempo automatisch. Bereite es früh auf deinem Smartphone vor oder kurz vor dem Konzert. <a href="konzert-setlist.html" style="color:var(--product-primary);text-decoration:underline;text-underline-offset:3px">Der Guide zur Konzert-Setlist →</a></p>
       </div>
       <div class="feat-media ib-duo">
-        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/de/inbeat-edit.png" alt="InBeat — Song bearbeiten" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
-        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/de/inbeat-setlist.png" alt="InBeat — Setlist bearbeiten" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
+        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/de/inbeat-edit.png" width="1080" height="1920" alt="InBeat — Song bearbeiten" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
+        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/de/inbeat-setlist.png" width="1080" height="1920" alt="InBeat — Setlist bearbeiten" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
       </div>
     </div>
 
@@ -396,8 +398,8 @@
         </ul>
       </div>
       <div class="feat-media photo-duo">
-        <div class="photo-card"><img src="/assets/photos/inbeat-live-dark.jpg" alt="Ein Schlagzeuger bei einem nächtlichen Festival, InBeat am Schlagzeug befestigt, im dunklen Design" loading="lazy"></div>
-        <div class="photo-card"><img src="/assets/photos/inbeat-live-light.jpg" alt="Eine Band spielt bei Tageslicht auf der Straße, InBeat am Schlagzeug befestigt, im hellen Design" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/inbeat-live-dark.jpg" width="640" height="427" alt="Ein Schlagzeuger bei einem nächtlichen Festival, InBeat am Schlagzeug befestigt, im dunklen Design" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/inbeat-live-light.jpg" width="640" height="427" alt="Eine Band spielt bei Tageslicht auf der Straße, InBeat am Schlagzeug befestigt, im hellen Design" loading="lazy"></div>
       </div>
     </div>
 
@@ -503,7 +505,7 @@
       <p class="eyebrow">Stagia-Ökosystem</p>
       <h2 style="font-size:clamp(22px,2.4vw,28px);line-height:1.12;letter-spacing:-0.015em">Entwickelt, um zusammenzuarbeiten.</h2>
     </div>
-    <div class="eco-photo"><img src="/assets/photos/ecosystem-band.jpg" alt="Eine Band bei der Probe, mit InBeat und GigFlow Live" loading="lazy"></div>
+    <div class="eco-photo"><img src="/assets/photos/ecosystem-band.jpg" width="1000" height="667" alt="Eine Band bei der Probe, mit InBeat und GigFlow Live" loading="lazy"></div>
     <div class="ecosystem">
       <a class="eco" href="gigflow-live.html">
         <span class="d" style="background:var(--brand-amber-300);flex:none;margin-top:5px"></span>
@@ -527,8 +529,8 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="index.html">
-          <img src="/assets/stagia-logo-watermark.png" alt="" style="width:40px;height:40px">
+        <a class="brand" href="./">
+          <img src="/assets/stagia-logo-watermark.png" width="2000" height="2000" alt="" style="width:40px;height:40px">
           <span class="name">Stagia</span>
         </a>
         <p>Digitale Werkzeuge, für Musiker von Musikern gemacht: vergiss das Papier, behalte die Musik. Gedacht für Bühne, Probe und Organisation.</p>
@@ -557,7 +559,7 @@
     <div class="foot-bottom">
       <span>© 2026 Stagia · Von Musikern, für Musiker.</span>
       <span>contact@stagia.app</span>
-      <span>v0.1.68</span>
+      <span>v0.1.69</span>
     </div>
   </div>
 </footer>

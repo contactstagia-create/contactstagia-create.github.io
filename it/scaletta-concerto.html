@@ -79,7 +79,9 @@
   ]
 }
 </script>
-<style>html,body{background:#0C0A18}</style>
+<style>
+  /* Hauteur automatique des images dont la taille est déclarée */
+  :where(img[width][height]) { height: auto; }html,body{background:#0C0A18}</style>
 <link rel="stylesheet" href="/colors_and_type.css?v=4">
 <link rel="stylesheet" href="/product.css?v=4">
 <style>
@@ -264,8 +266,8 @@
 <!-- NAV -->
 <nav aria-label="Navigazione principale">
   <div class="nav-inner">
-    <a class="brand" href="index.html">
-      <img src="/assets/stagia-logo-watermark.png" alt="">
+    <a class="brand" href="./">
+      <img src="/assets/stagia-logo-watermark.png" width="2000" height="2000" alt="">
       <span class="name">Stagia</span>
     </a>
     <div class="nav-links">
@@ -331,7 +333,7 @@
         <p>Pesca dal tuo repertorio e spunta i brani da suonare: entrano nella scaletta con durata, tonalità e tempo.</p>
       </div>
       <div class="feat-media">
-        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/it/inbeat-library.png" alt="InBeat — Libreria" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
+        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/it/inbeat-library.png" width="1080" height="1920" alt="InBeat — Libreria" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
       </div>
     </div>
 
@@ -343,7 +345,7 @@
         <p>Per uno spazio di 45 minuti, aggiungi o togli brani finché il totale ci sta.</p>
       </div>
       <div class="feat-media">
-        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/it/inbeat-setlist.png" alt="InBeat — Modifica di una scaletta" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
+        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/it/inbeat-setlist.png" width="1080" height="1920" alt="InBeat — Modifica di una scaletta" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
       </div>
     </div>
 
@@ -355,7 +357,7 @@
         <p>In <strong>InBeat</strong> ogni riga mostra tonalità, tempo, durata e tempo cumulato: vedi dove cade ogni brano. Per uno spostamento lungo, tocca il suo numero.</p>
       </div>
       <div class="feat-media">
-        <div class="photo-card"><img src="/assets/photos/inbeat-live-light.jpg" alt="Una band che suona in strada alla luce del giorno, con InBeat montato sulla batteria nel tema chiaro" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/inbeat-live-light.jpg" width="640" height="427" alt="Una band che suona in strada alla luce del giorno, con InBeat montato sulla batteria nel tema chiaro" loading="lazy"></div>
       </div>
     </div>
 
@@ -375,7 +377,7 @@
         <p>Sul palco, <strong>InBeat</strong> mostra il tempo rimanente e carica il tempo di ogni brano.</p>
       </div>
       <div class="feat-media">
-        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/it/inbeat-live.png" alt="InBeat — Schermata dal vivo" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
+        <div class="phone"><div class="screen lb-canvas"><img src="/assets/screens/it/inbeat-live.png" width="1080" height="1920" alt="InBeat — Schermata dal vivo" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div></div>
       </div>
     </div>
   </div>
@@ -413,8 +415,8 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="index.html">
-          <img src="/assets/stagia-logo-watermark.png" alt="" style="width:40px;height:40px">
+        <a class="brand" href="./">
+          <img src="/assets/stagia-logo-watermark.png" width="2000" height="2000" alt="" style="width:40px;height:40px">
           <span class="name">Stagia</span>
         </a>
         <p>Strumenti digitali creati per i musicisti, da musicisti: dimentica la carta, tieni la musica. Pensati per il palco, la prova e l'organizzazione.</p>
@@ -443,7 +445,7 @@
     <div class="foot-bottom">
       <span>© 2026 Stagia · Fatte da musicisti, per i musicisti.</span>
       <span>contact@stagia.app</span>
-      <span>v0.1.68</span>
+      <span>v0.1.69</span>
     </div>
   </div>
 </footer>

@@ -54,7 +54,9 @@
   "publisher": { "@type": "Organization", "name": "Stagia", "url": "https://stagia.app/" }
 }
 </script>
-<style>html,body{background:#0C0A18}</style>
+<style>
+  /* Hauteur automatique des images dont la taille est déclarée */
+  :where(img[width][height]) { height: auto; }html,body{background:#0C0A18}</style>
 <link rel="stylesheet" href="/colors_and_type.css?v=4">
 <link rel="stylesheet" href="/product.css?v=4">
 <style>
@@ -122,8 +124,8 @@
 <!-- NAV -->
 <nav aria-label="Navegación principal">
   <div class="nav-inner">
-    <a class="brand" href="index.html">
-      <img src="/assets/stagia-logo-watermark.png" alt="">
+    <a class="brand" href="./">
+      <img src="/assets/stagia-logo-watermark.png" width="2000" height="2000" alt="">
       <span class="name">Stagia</span>
     </a>
     <div class="nav-links">
@@ -175,7 +177,7 @@
     </div>
     <div class="device-wrap">
       <div class="phone">
-        <div class="screen lb-canvas"><img src="/assets/screens/es/gigflow-live-stage.png" alt="GigFlow Live — Modo escenario" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="screen lb-canvas"><img src="/assets/screens/es/gigflow-live-stage.png" width="630" height="840" alt="GigFlow Live — Modo escenario" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
     <div class="hero-cta">
@@ -248,7 +250,7 @@
         <p>Accede a cualquier canción al instante, sin conexión y sin estrés. Búsqueda, tonalidad, tempo y duración a la vista, listos para el escenario. Con «Todas las canciones», la biblioteca se ordena en carpetas: una por cada categoría que creas, con su número de canciones. Un toque pliega o despliega una carpeta, y Live lo recuerda. Mueve una canción a una categoría desde su menú ⋯ → «Mover a una categoría…», y renombra o elimina una categoría desde su carpeta, sin eliminar nunca canciones. Las canciones de demostración permanecen en una carpeta «Demos» que puedes ocultar. También puedes filtrar por artista o por categoría.</p>
       </div>
       <div class="feat-media">
-        <div class="framed lb-canvas"><img src="/assets/screens/es/songs-list.png" alt="GigFlow Live — Biblioteca ordenada en carpetas por categoría" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="framed lb-canvas"><img src="/assets/screens/es/songs-list.png" width="1474" height="1400" alt="GigFlow Live — Biblioteca ordenada en carpetas por categoría" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
 
@@ -259,7 +261,7 @@
         <p>Crea tus setlists, reordénalas arrastrando y soltando, añade lugar y fecha. Selecciona varias canciones de tu biblioteca y crea una setlist con un solo toque, sin volver a escribir nada. La duración total se calcula automáticamente. Cambia el orden o sustituye una canción cuando quieras, incluso en el último minuto, directamente desde tu biblioteca. Lanza el concierto y mantén el control de principio a fin.</p>
       </div>
       <div class="feat-media">
-        <div class="framed lb-canvas"><img src="/assets/screens/es/setlists.png" alt="GigFlow Live — Setlists" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="framed lb-canvas"><img src="/assets/screens/es/setlists.png" width="1474" height="880" alt="GigFlow Live — Setlists" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
 
@@ -276,8 +278,8 @@
         </ul>
       </div>
       <div class="feat-media photo-duo">
-        <div class="photo-card"><img src="/assets/photos/live-mode-dark.jpg" alt="Una banda tocando de noche en un bistró, con GigFlow Live montado en los pies de micrófono en tema oscuro" loading="lazy"></div>
-        <div class="photo-card"><img src="/assets/photos/live-mode-light.jpg" alt="Una banda tocando de día en una terraza, con GigFlow Live montado en los pies de micrófono en tema claro" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/live-mode-dark.jpg" width="640" height="426" alt="Una banda tocando de noche en un bistró, con GigFlow Live montado en los pies de micrófono en tema oscuro" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/live-mode-light.jpg" width="640" height="427" alt="Una banda tocando de día en una terraza, con GigFlow Live montado en los pies de micrófono en tema claro" loading="lazy"></div>
       </div>
     </div>
 
@@ -288,7 +290,7 @@
         <p>Una fila de píldoras de colores en la parte superior de la pantalla representa cada sección de la canción. Un toque te lleva directamente. Las secciones nunca se cortan entre dos páginas.</p>
       </div>
       <div class="feat-media">
-        <div class="framed lb-canvas"><img src="/assets/screens/es/preview-song.png" alt="Barra de progreso — navegación por secciones" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="framed lb-canvas"><img src="/assets/screens/es/preview-song.png" width="1474" height="1816" alt="Barra de progreso — navegación por secciones" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
 
@@ -299,7 +301,7 @@
         <p>El menú ⋯ de la pantalla Live reúne tus ajustes. El control deslizante «Visualización» ofrece «Texto» (solo la letra), «Texto + acordes» o «Acordes» (una cuadrícula de acordes compacta); un segundo control ajusta los diagramas de acordes: Oculto, Diagramas o Multilínea. Más abajo, el control del tema pasa de Oscuro a Día o Sol, con un botón de Contraste. Letra coloreada, negrita, secciones, barra de secciones, Beat/Tempo y subdivisiones se activan con un toque. El menú se mueve arrastrándolo para que no tape lo que lees.</p>
       </div>
       <div class="feat-media">
-        <div class="framed lb-canvas"><img src="/assets/screens/es/live-reglages-affichage.png" alt="Menú Ajustes de pantalla de GigFlow Live: controles Visualización (Texto, Texto + acordes, Acordes), diagramas (Oculto, Diagramas, Multilínea) y tema (Oscuro, Día, Sol)" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="framed lb-canvas"><img src="/assets/screens/es/live-reglages-affichage.png" width="1474" height="1970" alt="Menú Ajustes de pantalla de GigFlow Live: controles Visualización (Texto, Texto + acordes, Acordes), diagramas (Oculto, Diagramas, Multilínea) y tema (Oscuro, Día, Sol)" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
 
@@ -319,7 +321,7 @@
         <a class="more" href="gigflow-editor.html" style="color:var(--brand-amber-300);">Descubre GigFlow Editor para preparar tus canciones <i data-lucide="arrow-right"></i></a>
       </div>
       <div class="feat-media">
-        <div class="framed lb-canvas"><img src="/assets/screens/es/editor-live-preview.png" alt="Vista previa en GigFlow Editor: cómo se verá una canción en el escenario" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
+        <div class="framed lb-canvas"><img src="/assets/screens/es/editor-live-preview.png" width="480" height="690" alt="Vista previa en GigFlow Editor: cómo se verá una canción en el escenario" loading="lazy" data-lightbox><span class="lb-badge" aria-hidden="true"><i data-lucide="maximize-2"></i></span></div>
       </div>
     </div>
 
@@ -428,11 +430,11 @@
     </div>
     <div class="eco-photos">
       <div>
-        <div class="photo-card"><img src="/assets/photos/live-ecosystem-band.jpg" alt="Una banda completa en un festival, con GigFlow Live en tres pies de micrófono e InBeat en la batería" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/live-ecosystem-band.jpg" width="1000" height="609" alt="Una banda completa en un festival, con GigFlow Live en tres pies de micrófono e InBeat en la batería" loading="lazy"></div>
         <p class="eco-cap">En el escenario, con banda completa</p>
       </div>
       <div>
-        <div class="photo-card"><img src="/assets/photos/live-duo.jpg" alt="Un dúo al piano, con GigFlow Live en un atril junto al teclado" loading="lazy"></div>
+        <div class="photo-card"><img src="/assets/photos/live-duo.jpg" width="700" height="467" alt="Un dúo al piano, con GigFlow Live en un atril junto al teclado" loading="lazy"></div>
         <p class="eco-cap">En dúo, en casa</p>
       </div>
     </div>
@@ -459,8 +461,8 @@
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="index.html">
-          <img src="/assets/stagia-logo-watermark.png" alt="" style="width:40px;height:40px">
+        <a class="brand" href="./">
+          <img src="/assets/stagia-logo-watermark.png" width="2000" height="2000" alt="" style="width:40px;height:40px">
           <span class="name">Stagia</span>
         </a>
         <p>Herramientas digitales creadas para músicos, por músicos: olvida el papel, quédate con la música. Pensadas para el escenario, el ensayo y la organización.</p>
@@ -489,7 +491,7 @@
     <div class="foot-bottom">
       <span>© 2026 Stagia · Por músicos, para músicos.</span>
       <span>contact@stagia.app</span>
-      <span>v0.1.68</span>
+      <span>v0.1.69</span>
     </div>
   </div>
 </footer>
