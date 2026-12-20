@@ -209,6 +209,11 @@
     .ib-hero-m .sub { margin: 0; }
     .hero-copy > .eyebrow, .hero-copy > h1 { display: none; }
   }
+  .qr-block { display: flex; align-items: center; justify-content: center; gap: 20px; margin: 32px auto 0; max-width: 520px; text-align: left; }
+  .qr-block img { flex: none; border-radius: 10px; background: #fff; }
+  .qr-block p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--fg-2); }
+  @media (max-width: 560px) { .qr-block { flex-direction: column; text-align: center; } }
+  @media (hover: none) and (pointer: coarse) { .qr-block { display: none; } }
 </style>
 </head>
 <body>
@@ -501,6 +506,10 @@
       <a class="web-badge" href="inbeat-web/" target="_blank" rel="noopener noreferrer" aria-label="InBeat dans le navigateur"><i data-lucide="globe" aria-hidden="true"></i><span class="wb-text"><small>InBeat dans le</small><b>Navigateur</b></span></a>
     </div>
     <p class="cta-note">Sur scène, l’appli Android est la version complète. Dans le navigateur, essayez et répétez sans rien installer. <span class="cta-limit">La synchro entre appareils (Master/Slave) est réservée à l’appli Android. Compatibilité non garantie sur les anciens iPhone et navigateurs. <a href="aide.html#inbeat-web">Voir les limites</a></span></p>
+    <div class="qr-block">
+      <img src="/assets/qr-inbeat-play.svg" width="171" height="171" alt="QR code : ouvrir la fiche InBeat sur Google Play" loading="lazy">
+      <p>Sur ordinateur ? Scannez ce code avec votre téléphone pour ouvrir InBeat sur Google Play.</p>
+    </div>
   </div>
 </section>
 

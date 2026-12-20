@@ -209,6 +209,11 @@
     .ib-hero-m .sub { margin: 0; }
     .hero-copy > .eyebrow, .hero-copy > h1 { display: none; }
   }
+  .qr-block { display: flex; align-items: center; justify-content: center; gap: 20px; margin: 32px auto 0; max-width: 520px; text-align: left; }
+  .qr-block img { flex: none; border-radius: 10px; background: #fff; }
+  .qr-block p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--fg-2); }
+  @media (max-width: 560px) { .qr-block { flex-direction: column; text-align: center; } }
+  @media (hover: none) and (pointer: coarse) { .qr-block { display: none; } }
 </style>
 </head>
 <body>
@@ -501,6 +506,10 @@
       <a class="web-badge" href="/inbeat-web/" target="_blank" rel="noopener noreferrer" aria-label="InBeat in your browser"><i data-lucide="globe" aria-hidden="true"></i><span class="wb-text"><small>InBeat in your</small><b>Browser</b></span></a>
     </div>
     <p class="cta-note">On stage, the Android app is the complete version. In your browser, try it out and rehearse without installing anything. <span class="cta-limit">Device-to-device sync (Master/Slave) is Android-only. Compatibility is not guaranteed on older iPhones and browsers. <a href="aide.html#inbeat-web">See the limits</a></span></p>
+    <div class="qr-block">
+      <img src="/assets/qr-inbeat-play.svg" width="171" height="171" alt="QR code: open the InBeat page on Google Play" loading="lazy">
+      <p>On a computer? Scan this code with your phone to open InBeat on Google Play.</p>
+    </div>
   </div>
 </section>
 

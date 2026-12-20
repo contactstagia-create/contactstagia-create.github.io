@@ -209,6 +209,11 @@
     .ib-hero-m .sub { margin: 0; }
     .hero-copy > .eyebrow, .hero-copy > h1 { display: none; }
   }
+  .qr-block { display: flex; align-items: center; justify-content: center; gap: 20px; margin: 32px auto 0; max-width: 520px; text-align: left; }
+  .qr-block img { flex: none; border-radius: 10px; background: #fff; }
+  .qr-block p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--fg-2); }
+  @media (max-width: 560px) { .qr-block { flex-direction: column; text-align: center; } }
+  @media (hover: none) and (pointer: coarse) { .qr-block { display: none; } }
 </style>
 </head>
 <body>
@@ -497,6 +502,10 @@
       <a class="gp-badge gp-badge-fr" href="https://play.google.com/store/apps/details?id=com.stagia.inbeat&referrer=utm_source%3Dstagia.app%26utm_medium%3Dsite%26utm_campaign%3Dbouton_play" target="_blank" rel="noopener noreferrer" aria-label="InBeat no Google Play"><img src="/assets/google-play/pt-br_badge_web_generic.png" alt="Disponível no Google Play" width="646" height="250"></a> <a class="web-badge" href="/inbeat-web/" target="_blank" rel="noopener noreferrer" aria-label="InBeat no seu navegador"><i data-lucide="globe" aria-hidden="true"></i><span class="wb-text"><small>InBeat no seu</small><b>Navegador</b></span></a>
     </div>
     <p class="cta-note">No palco, o app para Android é a versão completa. No navegador, você pode experimentar e ensaiar sem instalar nada. <span class="cta-limit">A sincronização entre dispositivos (Master/Slave) é só para Android. A compatibilidade não é garantida em iPhones e navegadores antigos. <a href="aide.html#inbeat-web">Ver os limites</a></span></p>
+    <div class="qr-block">
+      <img src="/assets/qr-inbeat-play.svg" width="171" height="171" alt="Código QR: abrir a página do InBeat no Google Play" loading="lazy">
+      <p>No computador? Escaneie este código com o celular para abrir o InBeat no Google Play.</p>
+    </div>
   </div>
 </section>
 
