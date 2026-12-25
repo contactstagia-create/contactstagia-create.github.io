@@ -188,13 +188,13 @@ section.block { padding: 72px 0; }
 .key p { font-size: 13px; color: var(--fg-3); line-height: 1.5; margin: 0; }
 
 /* ---------------- FREEMIUM BANNER ---------------- */
-.freemium {
+.bandeau-gratuit {
   margin-top: 36px; display: flex; align-items: center; gap: 14px; justify-content: center;
   background: var(--product-tint); border: 1px solid color-mix(in srgb, var(--product-primary) 30%, transparent);
   border-radius: var(--r-lg); padding: 16px 22px;
 }
-.freemium i { width: 20px; height: 20px; color: var(--product-primary); }
-.freemium span { font-family: var(--font-display); font-weight: 700; font-size: 16px; color: var(--fg-1); }
+.bandeau-gratuit i { width: 20px; height: 20px; color: var(--product-primary); }
+.bandeau-gratuit span { font-family: var(--font-display); font-weight: 700; font-size: 16px; color: var(--fg-1); }
 
 /* ---------------- DETAIL FEATURES (alternating) ---------------- */
 .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding: 56px 0; }
