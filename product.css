@@ -361,7 +361,7 @@ footer { border-top: 1px solid var(--border-subtle); padding: 60px 0 38px; }
 .gp-badge-fr img { height: calc(var(--bh) * 1.30208); left: 0; top: calc(var(--bh) * -0.15104); }
 .gp-badge-en { width: calc(var(--bh) * 3.3571); }
 .gp-badge-en img { height: calc(var(--bh) * 1.4881); left: calc(var(--bh) * -0.24405); top: calc(var(--bh) * -0.24405); }
-.web-badge { box-sizing: border-box; width: calc(var(--bh) * 3.36); display: flex; align-items: center; gap: calc(var(--bh) * 0.21); padding: 0 calc(var(--bh) * 0.2) 0 calc(var(--bh) * 0.23); background: #000; color: #fff; border: 1px solid #a6a6a6; border-radius: calc(var(--bh) * 0.14); text-decoration: none; transition: border-color 120ms ease, transform 80ms ease; }
+.web-badge { box-sizing: border-box; width: max-content; min-width: calc(var(--bh) * 3.36); display: flex; align-items: center; gap: calc(var(--bh) * 0.21); padding: 0 calc(var(--bh) * 0.2) 0 calc(var(--bh) * 0.23); background: #000; color: #fff; border: 1px solid #a6a6a6; border-radius: calc(var(--bh) * 0.14); text-decoration: none; transition: border-color 120ms ease, transform 80ms ease; }
 .web-badge:hover { border-color: #fff; }
 .web-badge:active { transform: scale(0.97); }
 .web-badge i, .web-badge svg { width: calc(var(--bh) * 0.6); height: calc(var(--bh) * 0.6); flex: none; stroke-width: 1.6; }
