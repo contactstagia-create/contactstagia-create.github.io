@@ -55,6 +55,13 @@
       learnMore: 'Per saperne di più',
       refuse: 'Rifiuta',
       accept: 'Accetta'
+    },
+    nl: {
+      dialogLabel: 'Cookietoestemming',
+      text: 'Deze site gebruikt Google Analytics om het bezoek te meten, alleen als je accepteert. Als je weigert, wordt er geen cookie geplaatst en wordt er voor deze meting niets naar Google gestuurd. ',
+      learnMore: 'Meer informatie',
+      refuse: 'Weigeren',
+      accept: 'Accepteren'
     }
   };
   var lang = (document.documentElement.lang || 'fr').slice(0, 2).toLowerCase();

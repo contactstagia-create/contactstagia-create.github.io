@@ -9,7 +9,8 @@
     es: ['Abre InBeat en tu', 'En Android:'],
     pt: ['Abra o InBeat no seu', 'No Android:'],
     de: ['InBeat öffnen im', 'Für Android:'],
-    it: ['Apri InBeat nel', 'Su Android:']
+    it: ['Apri InBeat nel', 'Su Android:'],
+    nl: ['Open InBeat in je', 'Op Android:']
   };
   var t = T[(document.documentElement.lang || 'fr').slice(0, 2).toLowerCase()] || T.en;
   Array.prototype.forEach.call(document.querySelectorAll('.hero-actions.dual'), function (box) {
